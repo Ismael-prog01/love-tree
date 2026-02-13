@@ -1,0 +1,92 @@
+/* Reset y Fuentes */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); 
+    /* Fondo alternativo más romántico */
+    background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #4a4a4a;
+}
+
+/* Contenedor Principal */
+.container {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+}
+
+/* Tipografía */
+.title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3.5rem;
+    color: #d6336c;
+    margin-top: 20px;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+    animation: fadeIn 2s ease-in;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #721c24;
+}
+
+/* Contador */
+.timer {
+    font-size: 1.5rem;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(214, 51, 108, 0.2);
+    display: inline-block;
+    color: #c2255c;
+}
+
+/* Canvas del Árbol */
+.canvas-container {
+    margin: 20px auto;
+    height: 400px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+canvas {
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Animación de fondo (Corazones) */
+.heart-bg {
+    position: absolute;
+    color: rgba(255, 255, 255, 0.5);
+    animation: floatUp linear infinite;
+    bottom: -10vh;
+    z-index: 1;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .title { font-size: 2.5rem; }
+    .timer { font-size: 1.1rem; }
+    .canvas-container { height: 300px; }
+}
